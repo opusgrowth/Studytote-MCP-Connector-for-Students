@@ -1,0 +1,28 @@
+{
+  "name": "studytote",
+  "version": "1.0.0",
+  "description": "Homework, assignments and exams from your own courses, plus flashcards, quizzes, exam prep and study plans. Connects the Studytote MCP server and adds five study-coaching skills.",
+  "author": {
+    "name": "Opus Growth",
+    "email": "support@studytote.com",
+    "url": "https://studytote.com"
+  },
+  "homepage": "https://studytote.com/docs/connect-claude/",
+  "license": "MIT",
+  "keywords": [
+    "education",
+    "students",
+    "homework",
+    "assignments",
+    "flashcards",
+    "exam prep",
+    "study plan",
+    "canvas",
+    "lms"
+  ],
+  "privacyPolicyUrl": "https://studytote.com/privacy/",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://studytote.com/docs/connect-claude/",
+  "supportUrl": "https://studytote.com/contact/",
+  "termsOfServiceUrl": "https://studytote.com/terms/"
+}

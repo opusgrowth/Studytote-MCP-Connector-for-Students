@@ -1,0 +1,15 @@
+{
+  "name": "studytote",
+  "description": "The Studytote plugin for Claude: study from your own courses with homework, assignment, exam, flashcard and study-plan help.",
+  "owner": {
+    "name": "Opus Growth",
+    "email": "support@studytote.com"
+  },
+  "plugins": [
+    {
+      "name": "studytote",
+      "source": "./",
+      "description": "Homework, assignments and exams from your own courses, plus flashcards, quizzes, exam prep and study plans."
+    }
+  ]
+}
