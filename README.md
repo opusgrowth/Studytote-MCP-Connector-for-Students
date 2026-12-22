@@ -43,8 +43,10 @@ You can revoke it from your Studytote account page.
 ## Data and privacy
 
 - Studytote is read-only toward your institution: no tool submits, edits or deletes anything in an LMS.
-- Studytote never receives your conversation, only the tool requests Claude sends. The only AI model it uses is a
-  text-embedding model for search by meaning (Google Vertex AI, Frankfurt); it generates no text, images, audio or video.
+- Studytote never receives your conversation, only the tool requests Claude sends. It uses two models: open-source
+  OCR (Tesseract) on its own servers to read the printed text on scanned PDF pages, without sending the pages to any
+  other service for this, and a text-embedding model for search by meaning (Google Vertex AI, Frankfurt). Neither writes text of its own or
+  generates images, audio or video.
 - Write tools change only your own Studytote study data (flashcards, review results, study plans); delete tools
   remove only items you ask to remove.
 - Privacy policy: https://studytote.com/privacy/
