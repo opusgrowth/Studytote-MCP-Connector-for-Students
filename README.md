@@ -23,9 +23,11 @@ children.
 - A Studytote account (free plan available) at https://studytote.com. Accounts are for adults aged 18 and older:
   sign-up asks for your birth year, and the month and day when needed,
   and refuses anyone under 18.
-- At least one source connected in Studytote: a course calendar (ICS) link or uploaded files (PDF, Word, PowerPoint,
-  text). On the Pro plan you can also connect Google Classroom or Moodle with your own account, and Canvas,
-  Blackboard Learn or D2L Brightspace once your college or university has enabled Studytote.
+- Connecting your courses is optional. Homework you bring into the chat, flashcards, practice questions and study plans
+  work without a course. To see your own courses, deadlines and lecture notes, add a source in Studytote: a course
+  calendar (ICS) link or uploaded files (PDF, Word, PowerPoint, text). On the Pro plan you can also connect Google
+  Classroom or Moodle with your own account, and Canvas, Blackboard Learn or D2L Brightspace once your college or
+  university has enabled Studytote.
 
 ## Install
 
