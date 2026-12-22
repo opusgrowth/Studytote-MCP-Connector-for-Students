@@ -4,6 +4,9 @@ Study from your own courses in Claude. The plugin connects the Studytote MCP ser
 skills, so Claude can show what homework is due, explain an assignment and its rubric, quiz you on your flashcards
 and build an exam plan from your syllabus and lecture notes.
 
+Studytote is for adults only: university, college and adult learners aged 18 and older. It does not collect data from
+children.
+
 ## What it includes
 
 | Part | What it does |
@@ -17,8 +20,8 @@ and build an exam plan from your syllabus and lecture notes.
 
 ## Requirements
 
-- A Studytote account (free plan available) at https://studytote.com, for students aged 13 and older. Claude's own
-  age rules also apply.
+- A Studytote account (free plan available) at https://studytote.com. Accounts are for adults aged 18 and older,
+  and sign-up asks you to confirm that you are 18 or older.
 - At least one source connected in Studytote: a course calendar (ICS) link, uploaded files (PDF, Word, PowerPoint,
   text), or Canvas, Blackboard Learn, D2L Brightspace, Moodle or Google Classroom.
 
