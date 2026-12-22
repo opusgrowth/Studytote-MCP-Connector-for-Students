@@ -1,6 +1,6 @@
 # Studytote plugin for Claude
 
-Study from your own courses in Claude. The plugin connects the Studytote MCP server and adds five study-coaching
+Study help for university and college students, from your own courses in Claude. The plugin connects the Studytote MCP server and adds five study-coaching
 skills, so Claude can show what homework is due, explain an assignment and its rubric, quiz you on your flashcards
 and build an exam plan from your syllabus and lecture notes.
 

@@ -1,7 +1,7 @@
 {
   "name": "studytote",
-  "version": "1.0.2",
-  "description": "Homework, assignments and exams from your own courses, plus flashcards, quizzes, exam prep and study plans, for university and adult learners aged 18+. Connects the Studytote MCP server and adds five study-coaching skills.",
+  "version": "1.0.3",
+  "description": "Study help for university students aged 18+: homework, assignments and exams from your own courses, plus flashcards, quizzes, exam prep and study plans. Connects the Studytote MCP server and adds five study-coaching skills.",
   "author": {
     "name": "Opus Growth",
     "email": "support@studytote.com",
@@ -11,6 +11,8 @@
   "license": "MIT",
   "keywords": [
     "education",
+    "students",
+    "study",
     "homework",
     "assignments",
     "flashcards",
@@ -22,7 +24,7 @@
     "college"
   ],
   "privacyPolicyUrl": "https://studytote.com/privacy/",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/icon.png",
   "documentationUrl": "https://studytote.com/docs/connect-claude/",
   "supportUrl": "https://studytote.com/contact/",
   "termsOfServiceUrl": "https://studytote.com/terms/"

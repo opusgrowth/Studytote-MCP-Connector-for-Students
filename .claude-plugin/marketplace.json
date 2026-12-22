@@ -1,6 +1,6 @@
 {
   "name": "studytote",
-  "description": "The Studytote plugin for Claude: study from your own courses with homework, assignment, exam, flashcard and study-plan help. For adults aged 18 and older.",
+  "description": "The Studytote plugin for Claude: university students study from their own courses with homework, assignment, exam, flashcard and study-plan help. For adults aged 18 and older.",
   "owner": {
     "name": "Opus Growth",
     "email": "support@studytote.com"
@@ -9,7 +9,7 @@
     {
       "name": "studytote",
       "source": "./",
-      "description": "Homework, assignments and exams from your own courses, plus flashcards, quizzes, exam prep and study plans, for university and adult learners aged 18+."
+      "description": "Study help for university students aged 18+: homework, assignments and exams from your own courses, plus flashcards, quizzes, exam prep and study plans."
     }
   ]
 }
