@@ -11,7 +11,7 @@ children.
 
 | Part | What it does |
 |---|---|
-| MCP server `studytote` (`https://studytote.com/mcp`) | 18 tools over your Studytote account: courses, assignments with rubrics and due dates, syllabus dates and grade weights, search across your lecture notes and readings, flashcards with spaced repetition, study plans. Three views: flashcards, weekly plan, school connect. |
+| MCP server `studytote` (`https://studytote.com/mcp`) | 18 tools over your Studytote account: courses, assignments with rubrics and due dates, syllabus dates and grade weights, search across your lecture notes and readings, flashcards with spaced repetition, study plans. Three views: flashcards, weekly plan, and your sources with connect buttons. |
 | Skill `study-coach` | Ground rules for tutoring: use your materials, cite file and page, teach rather than write your work, save only with your approval. |
 | Skill `whats-due` | What is due soon across all courses and what to start first. |
 | Skill `assignment-coach` | What an assignment asks for, how the rubric grades it, and a plan to do it yourself. |
@@ -23,8 +23,9 @@ children.
 - A Studytote account (free plan available) at https://studytote.com. Accounts are for adults aged 18 and older:
   sign-up asks for your birth year, and the month and day when needed,
   and refuses anyone under 18.
-- At least one source connected in Studytote: a course calendar (ICS) link, uploaded files (PDF, Word, PowerPoint,
-  text), or Canvas, Blackboard Learn, D2L Brightspace, Moodle or Google Classroom.
+- At least one source connected in Studytote: a course calendar (ICS) link or uploaded files (PDF, Word, PowerPoint,
+  text). On the Pro plan you can also connect Google Classroom or Moodle with your own account, and Canvas,
+  Blackboard Learn or D2L Brightspace once your college or university has enabled Studytote.
 
 ## Install
 
@@ -39,7 +40,7 @@ You can revoke it from your Studytote account page.
 
 ## Data and privacy
 
-- Studytote is read-only toward schools: no tool submits, edits or deletes anything in a school system.
+- Studytote is read-only toward your institution: no tool submits, edits or deletes anything in an LMS.
 - Studytote never receives your conversation, only the tool requests Claude sends. The only AI model it uses is a
   text-embedding model for search by meaning (Google Vertex AI, Frankfurt); it generates no text, images, audio or video.
 - Write tools change only your own Studytote study data (flashcards, review results, study plans); delete tools
