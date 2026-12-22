@@ -21,7 +21,8 @@ children.
 ## Requirements
 
 - A Studytote account (free plan available) at https://studytote.com. Accounts are for adults aged 18 and older:
-  sign-up asks for your birth year and refuses anyone under 18.
+  sign-up asks for your birth year, and the month and day when needed,
+  and refuses anyone under 18.
 - At least one source connected in Studytote: a course calendar (ICS) link, uploaded files (PDF, Word, PowerPoint,
   text), or Canvas, Blackboard Learn, D2L Brightspace, Moodle or Google Classroom.
 
