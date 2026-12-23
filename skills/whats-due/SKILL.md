@@ -1,15 +1,22 @@
 ---
 name: whats-due
-description: Show a student what homework, assignments, quizzes and exams are due soon across all their courses and what to start first. Use for "what's due", "what homework do I have", "what should I work on today".
+description: Show a student what homework, assignments, quizzes and exams are overdue or due soon across all their courses and what to start first, and mark things done. Use for "what's due", "what homework do I have", "what did I miss", "what should I work on today", "I finished my essay".
 ---
 
 # What's due
 
-1. `list_assignments` with `due_within_days` 7 (or the period the student names) across all courses.
-2. Group by day in the student's time zone. Flag anything late or due within 24 hours.
-3. Suggest an order to work in, with a short reason for each: due date, points or grade weight
-   (`get_syllabus`), and how much work the rubric implies (`get_assignment` for the ones that matter).
-4. Offer the next step: open the first assignment together, or turn the list into dated study sessions with
-   `save_study_plan` after the student agrees.
+1. Call `list_assignments` with `due_within_days` 7, or the period the student names. Overdue work comes with it, in
+   its own group.
+2. Start with what is overdue. If `submission_known` is false, the source can't tell whether it was handed in: ask
+   "Did you hand these in?" and mark the finished ones with `update_assignment`, `status` "done".
+3. Then today, this week and later. If the app shows the list as a card, don't list it again in the chat.
+4. Suggest what to start first, with a short reason: the date, the points, the grade weight (`get_syllabus`), or the
+   size of the task (`get_assignment`, only for the ones that decide the order). Don't guess a weight you haven't read.
+5. End with one question. Usually: work on the first one now, or spread the week over study sessions?
 
-Keep it short: the list, the order, one question back to the student.
+If the list is empty, look at the counts and the hint in the result. No courses or homework yet: ask the student what
+they have to do and by when, and save it with `save_assignments`. All done: say so and name the next date.
+
+When the student says they finished something, find it in the list, mark it done and say what is left this week.
+
+Keep it short: what is late, what comes first, one question.
